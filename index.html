@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A cat behind a black hole</title>
+  <meta name="description" content="Drag a cat, or your own photo, behind a black hole and watch its light bend into a ring.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='black' stroke='%23ffb35c' stroke-width='2.5'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="space">
+  <canvas id="space" tabindex="0" role="img" aria-label="A cat's face floating behind a black hole that bends its light. Use arrow keys to move it."></canvas>
+  <header>
+    <h1>A cat behind a black hole</h1>
+    <p id="hint">Drag the cat</p>
+  </header>
+  <div class="controls">
+    <p id="message" role="status"></p>
+    <label class="slider" for="gravity"><span>No gravity</span><input id="gravity" type="range" min="0" max="1" step="0.01" value="1" aria-label="Gravity"><span>Real gravity</span></label>
+    <div class="row">
+      <label class="button main">Use your photo<input id="file" type="file" accept="image/*"></label>
+      <button type="button" id="play">Pause</button>
+      <button type="button" id="save">Save picture</button>
+    </div>
+    <p class="small">Your photo stays on your device. <a href="how.html">See how light bends</a></p>
+  </div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
