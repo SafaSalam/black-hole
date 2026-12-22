@@ -2,6 +2,8 @@
 
 A black hole that bends light live in your browser. Drag a cat behind it, or your own photo, and watch the face stretch, split in two and wrap into a ring.
 
+**[Try it with your own photo](https://safasalam.github.io/black-hole/)**
+
 ![A cat's face bent into a ring around a glowing black hole](images/preview.jpg)
 
 This is day 2 of learning computer graphics from scratch, by philsafa. The cat is the one [drawn with straight lines on day 1](https://github.com/SafaSalam/tiny-graphics-engine).
