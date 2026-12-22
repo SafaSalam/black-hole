@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How light bends around a black hole</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+  <main>
+    <p><a href="./">Back to the black hole</a></p>
+    <h1>Follow the light backwards</h1>
+    <p>Real light travels from things into your eye. The code does it in reverse. For each pixel, it sends a ray out of your eye (the white dot) and finds what that ray hits. That is ray tracing.</p>
+    <canvas id="rays" role="img" aria-label="Rays of light leaving an eye and curving around a black hole"></canvas>
+    <p id="fate" role="status"></p>
+    <label for="aim">Aim the orange ray</label>
+    <input id="aim" type="range" min="-0.6" max="0.6" step="0.001">
+    <label class="slider" for="gravity"><span>No gravity</span><input id="gravity" type="range" min="0" max="1" step="0.01" value="1" aria-label="Gravity"><span>Real gravity</span></label>
+    <p>Aim just outside the hole and the ray still falls in. The dark circle you see is about 2.6 times wider than the hole itself.</p>
+    <p>Rays that miss get turned. So light from a cat hidden behind the hole can reach you around every side at once, and you see it as a ring.</p>
+  </main>
+  <script type="module" src="src/rays.js"></script>
+</body>
+</html>
