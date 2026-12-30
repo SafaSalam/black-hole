@@ -1,5 +1,9 @@
 # A cat behind a black hole
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-2EA44F)](https://safasalam.github.io/black-hole/)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white)
+
 A black hole that bends light live in your browser. Drag a cat behind it, or your own photo, and watch the face stretch, split in two and wrap into a ring.
 
 **[Try it with your own photo](https://safasalam.github.io/black-hole/)**
